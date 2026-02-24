@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiHolaMundo_ADAIR.MainPage"
+             Title="Mi primera app MAUI"
+             BackgroundColor="{StaticResource Primary}">
+
+    <VerticalStackLayout
+        Spacing="20"
+        Padding="30"
+        VerticalOptions="Center">
+
+        <Label
+            Text="Hola, soy Adair, esta es mi primera app MAUI."
+            TextColor="{StaticResource White}"
+            FontSize="22"
+            HorizontalOptions="Center"
+            HorizontalTextAlignment="Center" />
+
+        <Button
+            Text="Ver frase motivadora"
+            BackgroundColor="{StaticResource Secondary}"
+            TextColor="{StaticResource White}"
+            CornerRadius="10"
+            Padding="10"
+            Clicked="OnVerFraseMotivadoraClicked" />
+
+    </VerticalStackLayout>
+
+</ContentPage>

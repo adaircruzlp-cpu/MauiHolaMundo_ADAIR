@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiHolaMundo_ADAIR.MotivacionPage"
+             Title="PRESIONE PARA LA FRASE"
+             BackgroundColor="#0B7285">
+
+    <VerticalStackLayout
+        Spacing="20"
+        Padding="30"
+        VerticalOptions="Center">
+
+        <Label
+            Text="Nunca dejes de aprender, porque la vida nunca deja de enseñar."
+            TextColor="{StaticResource White}"
+            FontSize="24"
+            HorizontalOptions="Center"
+            HorizontalTextAlignment="Center" />
+
+        <Button
+            Text="Regresar"
+            BackgroundColor="{StaticResource Secondary}"
+            TextColor="{StaticResource White}"
+            CornerRadius="10"
+            Padding="10"
+            Clicked="OnRegresarClicked" />
+
+    </VerticalStackLayout>
+
+</ContentPage>
